@@ -1,0 +1,23 @@
+body{
+    background-color: rgb(125, 106, 140);
+}
+div.class{
+    background-color: rgb(252, 247, 247);
+       color: black;
+       font-weight: bold;
+       margin: 50px;
+       height: 30px;
+       width: 100px;
+}
+#id{
+    background-color: rgb(91, 69, 69);
+    width: 100px;
+    margin: 50px;
+    height: 35px;
+}
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 1rem 0;
+}

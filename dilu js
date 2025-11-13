@@ -1,0 +1,15 @@
+console .log (hallo);
+const my name="dilu";
+console .log("the script for",myname);
+const mainheading=document.queryselector("h1");
+const aboutsection=document.queryselector("about")
+console.log(mainheading);
+console.log(aboutsection);
+console.log("hallo world");
+
+function toggledarkMode()
+{
+const bodylements=document.body;
+themeTo
+}
+
